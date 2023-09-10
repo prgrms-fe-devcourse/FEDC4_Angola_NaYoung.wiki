@@ -4,6 +4,6 @@
 
 ### [2. 팀 문화](https://github.com/prgrms-fe-devcourse/FEDC4_Angola_NaYoung/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
 
-### 3. 개발 문화
+### [3. 개발 문화](https://github.com/prgrms-fe-devcourse/FEDC4_Angola_NaYoung/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%ED%99%94)
 
 ### 4. 기술 문서
